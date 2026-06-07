@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 400" role="img" aria-labelledby="title desc">
+  <title id="title">Juls EC</title>
+  <desc id="desc">Logo formado por círculos blancos, rojos y negros con pequeños círculos interiores como botones.</desc>
+  <defs>
+    <style>
+      .white{fill:#fff;stroke:#121212;stroke-width:5}
+      .red{fill:#e30613}
+      .black{fill:#050505}
+      .hole{fill:#fff}
+      .holeStroke{fill:#fff;stroke:#121212;stroke-width:4}
+    </style>
+  </defs>
+  <g transform="translate(20 18)">
+    <!-- fila superior -->
+    <circle class="white" cx="62" cy="62" r="58"/>
+    <circle class="white" cx="182" cy="62" r="58"/>
+    <circle class="white" cx="302" cy="62" r="58"/>
+    <circle class="holeStroke" cx="280" cy="40" r="13"/>
+    <circle class="holeStroke" cx="324" cy="40" r="13"/>
+    <circle class="holeStroke" cx="280" cy="84" r="13"/>
+    <circle class="holeStroke" cx="324" cy="84" r="13"/>
+
+    <!-- fila central con espacio vertical -->
+    <circle class="red" cx="182" cy="188" r="58"/>
+    <circle class="red" cx="302" cy="188" r="58"/>
+    <circle class="red" cx="422" cy="188" r="58"/>
+    <circle class="hole" cx="280" cy="166" r="13"/>
+    <circle class="hole" cx="324" cy="166" r="13"/>
+    <circle class="hole" cx="280" cy="210" r="13"/>
+    <circle class="hole" cx="324" cy="210" r="13"/>
+
+    <!-- fila inferior con espacio vertical -->
+    <circle class="black" cx="62" cy="314" r="58"/>
+    <circle class="black" cx="182" cy="314" r="58"/>
+    <circle class="black" cx="302" cy="314" r="58"/>
+    <circle class="hole" cx="40" cy="292" r="13"/>
+    <circle class="hole" cx="84" cy="292" r="13"/>
+    <circle class="hole" cx="40" cy="336" r="13"/>
+    <circle class="hole" cx="84" cy="336" r="13"/>
+  </g>
+</svg>
